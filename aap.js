@@ -1,0 +1,161 @@
+// DOM Practice
+console.log(document.children);
+
+// let headingE = document.getElementById("heading");
+
+// let para = document.getElementById("para1");
+// console.log(headingE.innerText); // ye element ka sirf text get krega
+// // Well Come Behisht
+
+// // console.log(headingE); // ye full element get krega
+// console.log(headingE.innerHTML); // ye element kay inside ka data get krega
+// //  // Well <u> Come</u> Behisht
+// console.log(para.innerHTML);
+
+// let input = document.querySelector("#Behisht"); // by id
+// let classInput = document.querySelector(".Behisht1"); // by Class
+
+// console.log(input);
+// console.log(classInput);
+
+/* let inputName = document.querySelector("#name");
+let inputEmail = document.querySelector("#email");
+console.log(inputName);
+console.log(inputName.placeholder);
+console.log(inputName.type);
+inputName.placeholder = "Noman"; // value update
+console.log(inputName.placeholder);
+
+console.log(inputEmail);
+console.log(inputEmail.placeholder);
+console.log(inputEmail.type);
+inputEmail.placeholder = "uddinsyed"; // value update
+console.log(inputEmail.placeholder);
+inputEmail.type = "password"; // type update
+console.log(inputEmail.type);
+
+let naam = document.getElementById("naam").value= "Qadri"; //1st method value update
+console.log(naam);
+naam.value = "Qadri"; // 2nd Methhod value update
+console.log(naam.value); */
+
+/*let allLi = document.querySelectorAll("li");
+console.log(allLi); // ye eik node list ban jati hai array ki tarah
+console.log(allLi[3].innerHTML);// sirf eik value get krni ho to
+allLi[2].innerHTML = "noman"; // agr sirf 1 item ki value change krni ho to node list ki
+
+allLi.forEach((list, index) => {
+  console.log(list.innerHTML);
+});*/
+// Events
+
+/*let save = document.getElementById("pas");
+let button = document.getElementById("btn");
+function showPas() {
+  if (button.innerHTML === "Show") {
+    save.type = "text"; // password ki type text kr di
+    button.innerHTML = "Hide"; // innerHTML kay text ko change kr diya
+  } else {
+    button.innerHTML === "Hide";
+    save.type = "password";
+    button.innerHTML = "Show";
+  }
+}*/
+/*let save = document.getElementById("pas");
+
+let button = document.querySelector("#btn");
+button.addEventListener("click", () => {
+  if (button.innerHTML === "Show") {
+    save.type = "text"; // password ki type text kr di
+    button.innerHTML = "Hide"; // innerHTML kay text ko change kr diya
+  } else {
+    button.innerHTML === "Hide";
+    save.type = "password";
+    button.innerHTML = "Show";
+  }
+});
+*/
+// text swipe
+
+/*let btn1 = document.querySelector("button");*/
+
+/*let heading = document.querySelector("h1");
+let para1 = document.querySelector("p");
+
+btn1.addEventListener("click", () => {
+  let headingData = heading.innerHTML;
+  let paraData = para1.innerHTML;
+  heading.innerHTML = paraData;
+  para1.innerHTML = headingData;
+  console.log(headingData, paraData);
+}); */
+
+/*let heading = document.querySelector("h1");
+let para1 = document.querySelector("p");
+
+btn1.addEventListener("click", () => {
+  heading.style.color = "purple";
+  para1.style.color = "blue";
+  heading.style.backgroundColor = "green";
+  para1.style.fontSize = "30px";
+});*/
+
+//  classList Methods
+/*
+let btnAdd = document.querySelector("#btnadd");
+let btnRemove = document.querySelector("#btnremove");
+let btnToggle = document.querySelector("#btntoggle");
+let pairEl = document.querySelectorAll("p,h3");
+
+let elements = document.querySelector("p");
+
+btnAdd.addEventListener("click", () => {
+  elements.classList.add("active");
+});
+
+btnRemove.addEventListener("click", () => {
+  elements.classList.remove("active");
+});
+
+btnToggle.addEventListener("click", () => {
+  pairEl.forEach((el) => {
+    el.classList.toggle("active");
+  });
+});
+*/
+/* textarea counter start
+
+ let elMain = document.querySelector("#text");
+let elCount = document.querySelector("#counter");
+
+elMain.addEventListener("keyup", () => {
+  elCount.innerHTML = elMain.value.length;
+});
+*/
+
+// Colour changer
+/*let body = document.querySelector("body");
+let btnChanger = document.querySelector("button");
+
+btnChanger.addEventListener("click", () => {
+  let red = Math.floor(Math.random() * 255);
+  let green = Math.floor(Math.random() * 255);
+  let blue = Math.floor(Math.random() * 255);
+
+  body.style.background = `rgb(${red},${green},${blue})`;
+});     */
+
+// Class Toggle (Dark/ Light Theme)
+/*
+let darkBtn = document.querySelector("#dark");
+let lightBtn = document.querySelector("#light");
+
+darkBtn.addEventListener("click", () => {
+  document.body.style.background = "black";
+  document.body.style.color = "white";
+});
+lightBtn.addEventListener("click", () => {
+  document.body.style.background = "white";
+  document.body.style.color = "black";
+});
+*/
