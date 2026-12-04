@@ -1,5 +1,5 @@
 // DOM Practice
-console.log(document.children);
+// console.log(document.children);
 
 // let headingE = document.getElementById("heading");
 
@@ -159,3 +159,76 @@ lightBtn.addEventListener("click", () => {
   document.body.style.color = "black";
 });
 */
+
+// Events mouse/ Keyboard
+/*
+let divMain = document.querySelector(".main");
+
+// mouseenter
+divMain.addEventListener("mouseenter", () => {
+  divMain.style.background = "green";
+});
+
+// mouseleave
+divMain.addEventListener("mouseleave", () => {
+  divMain.style.background = "blue";
+});
+// contextmenu
+divMain.addEventListener("contextmenu", () => {
+  divMain.style.background = "red";
+});
+// dblclick
+divMain.addEventListener("dblclick", () => {
+  divMain.style.background = "silver";
+});
+
+// mousemove
+let elMouse = document.querySelector(".mouse");
+
+elMouse.addEventListener("mousemove", () => {
+  elMouse.style.background = "violet";
+});
+
+elMouse.addEventListener("mouseleave", () => {
+  elMouse.style.background = "yellow";
+});
+
+// keydown
+
+let elKey = document.querySelector(".text");
+
+document.addEventListener("keydown", () => {
+  elKey.style.textTransform = "lowercase";
+});
+// keyup
+document.addEventListener("keyup", () => {
+  elKey.style.textTransform = "uppercase";
+}); */
+
+// Event objects
+// let elObject = document.querySelector(".object");
+// elObject.addEventListener("click", (e) => {
+//   console.log(e);
+//   console.log(e.type);
+//   console.log(e.clientX);
+//   console.log(e.clientY);
+//   console.log(e.target);
+//   console.log(e.currentTarget);
+// });
+// Event delegation
+// let eldelegation = document.querySelector(".delegation");
+// eldelegation.addEventListener("click", (e) => {
+//   console.log(e.target.tagName);
+
+//   if (e.target.tagName === "BUTTON") {
+//     console.log(e);
+//   }
+//   if (e.target.tagName === "H3") {
+//     console.log(e);
+//   }
+//   if (e.target.tagName === "P") {
+//     console.log("Noman", e);
+//   }
+// });
+
+//  Event Bubbling with stopPropagation
