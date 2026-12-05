@@ -232,3 +232,15 @@ document.addEventListener("keyup", () => {
 // });
 
 //  Event Bubbling with stopPropagation
+/*
+let developer = document.querySelector(".developerCard");
+developer.addEventListener("click", (e) => {
+  console.log(e);
+});
+
+let stackButton = document.querySelector("button");
+stackButton.addEventListener("click", (e) => {
+  e.stopPropagation();
+  console.log("Full Stack Developer");
+});
+*/
