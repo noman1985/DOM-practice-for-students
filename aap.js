@@ -101,28 +101,28 @@ btn1.addEventListener("click", () => {
 });*/
 
 //  classList Methods
-/*
-let btnAdd = document.querySelector("#btnadd");
-let btnRemove = document.querySelector("#btnremove");
-let btnToggle = document.querySelector("#btntoggle");
-let pairEl = document.querySelectorAll("p,h3");
 
-let elements = document.querySelector("p");
+// let btnAdd = document.querySelector("#btnadd");
+// let btnRemove = document.querySelector("#btnremove");
+// let btnToggle = document.querySelector("#btntoggle");
+// let pairEl = document.querySelectorAll("p,h3");
 
-btnAdd.addEventListener("click", () => {
-  elements.classList.add("active");
-});
+// let elements = document.querySelector("p");
 
-btnRemove.addEventListener("click", () => {
-  elements.classList.remove("active");
-});
+// btnAdd.addEventListener("click", () => {
+//   elements.classList.add("active");
+// });
 
-btnToggle.addEventListener("click", () => {
-  pairEl.forEach((el) => {
-    el.classList.toggle("active");
-  });
-});
-*/
+// btnRemove.addEventListener("click", () => {
+//   elements.classList.remove("active");
+// });
+
+// btnToggle.addEventListener("click", () => {
+//   pairEl.forEach((el) => {
+//     el.classList.toggle("active");
+//   });
+// });
+
 /* textarea counter start
 
  let elMain = document.querySelector("#text");
@@ -145,7 +145,7 @@ btnChanger.addEventListener("click", () => {
   body.style.background = `rgb(${red},${green},${blue})`;
 });     */
 
-// Class Toggle (Dark/ Light Theme)
+//  (Dark/ Light Theme)
 /*
 let darkBtn = document.querySelector("#dark");
 let lightBtn = document.querySelector("#light");
@@ -159,6 +159,16 @@ lightBtn.addEventListener("click", () => {
   document.body.style.color = "black";
 });
 */
+//  Class Toggle (Dark/ Light Theme)
+// let btnTheme = document.querySelector(".theme");
+// document.body;
+// btnTheme.addEventListener("click", () => {
+
+//   document.body.classList.toggle("dark");
+//   btnTheme.innerText = document.body.classList.contains("dark")
+//     ? "Light Mode"
+//     : "Dark Mode";
+// });
 
 // Events mouse/ Keyboard
 /*
@@ -244,3 +254,12 @@ stackButton.addEventListener("click", (e) => {
   console.log("Full Stack Developer");
 });
 */
+/* Create LightBox */
+// let elLightBox = document.querySelector("#imageBox");
+// elLightBox.addEventListener("click", (e) => {
+//   if (e.target.tagName == "IMG") {
+//     console.log(e.target.src);
+//     console.log(e.target);
+//     console.log(e.target.tagName);
+//   }
+// });
