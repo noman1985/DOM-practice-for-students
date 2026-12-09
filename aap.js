@@ -255,11 +255,24 @@ stackButton.addEventListener("click", (e) => {
 });
 */
 /* Create LightBox */
-// let elLightBox = document.querySelector("#imageBox");
-// elLightBox.addEventListener("click", (e) => {
-//   if (e.target.tagName == "IMG") {
-//     console.log(e.target.src);
-//     console.log(e.target);
-//     console.log(e.target.tagName);
-//   }
-// });
+whiteMdlDiv = document.querySelector(".whiteMdl img");
+modelElementDiv = document.querySelector(".modelElement"); // yaha div ko select kiya
+let elLightBox = document.querySelector("#imageBox");
+clsBtn = document.querySelector(".whiteMdl span"); // yaha image ko close krnay kay liye select kiya hai
+
+elLightBox.addEventListener("click", (e) => {
+  // console.log(e.target);
+  // console.log(e.target.tagName);
+
+  if (e.target.tagName == "IMG") {
+    // console.log(e.target.src);
+    let clickImg = e.target.src; // yaha if pr jo image click hoga us ko target kr kay src laga diya
+    modelElementDiv.classList.add("showModelElement"); // yaha class add huie hai jo css mai hai block wali
+    whiteMdlDiv.src = clickImg; // yaha img walay khali div mai click wala jaey image ajaey  ga
+  }
+});
+clsBtn.addEventListener("click", () => {
+  // yaha close kiya gaya hai image ko
+  modelElementDiv.classList.remove("showModelElement"); // classList remove
+  whiteMdlDiv.src = ""; // image walay path ko khali kr diya hai
+});

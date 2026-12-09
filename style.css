@@ -71,6 +71,7 @@
 
 #lightBox {
   width: 100%;
+  padding: 50px 0px;
 }
 #lightBox h1 {
   text-align: center;
@@ -88,10 +89,40 @@
   width: 100%;
   height: 250px;
 }
+.modelElement {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: none; /*display ko none kiya pehlay js mai block krengy*/
+}
+.whiteMdl {
+  width: 800px;
+  background-color: white;
+  position: fixed; /* psition fixed di hai */
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.whiteMdl img {
+  width: 100%;
+  display: block;
+}
+.whiteMdl span {
+  position: absolute; /* yaha parent ko fixed or is child ko absolute di hai */
+  cursor: pointer;
+  right: 0px;
+  color: whitesmoke;
+  font-size: 40px;
+}
+
+.showModelElement {
+  display: block; /* ye class js mai use hogi*/
+}
 
 /* Class Toggle (Dark/ Light Theme)  */
 
-.dark {
+/* .dark {
   background: black;
   color: whitesmoke;
 }
@@ -99,4 +130,4 @@
   margin: 50px;
   padding: 10px;
   border-radius: 10px;
-}
+} */
