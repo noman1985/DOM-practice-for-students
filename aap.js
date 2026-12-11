@@ -255,6 +255,7 @@ stackButton.addEventListener("click", (e) => {
 });
 */
 /* Create LightBox */
+/*
 whiteMdlDiv = document.querySelector(".whiteMdl img");
 modelElementDiv = document.querySelector(".modelElement"); // yaha div ko select kiya
 let elLightBox = document.querySelector("#imageBox");
@@ -275,4 +276,50 @@ clsBtn.addEventListener("click", () => {
   // yaha close kiya gaya hai image ko
   modelElementDiv.classList.remove("showModelElement"); // classList remove
   whiteMdlDiv.src = ""; // image walay path ko khali kr diya hai
+}); */
+
+//
+//  Traversing Concepts
+
+/*
+let mainEle = document.querySelector("#main");
+console.log(mainEle.children);
+console.log(mainEle.children.length);
+
+console.log(mainEle.children[2]);
+console.log(mainEle.children[1].innerHTML);
+mainEle.children[2].style.color = "blue";
+for (let v of mainEle.children) {
+  // sab child ko eik sath get krna for of loop kay through
+  console.log(v);
+  console.log(v.innerHTML);
+}
+// agr for Each lagana hai to array.from laganay pare ga
+Array.from(mainEle.children).forEach((list) => {
+  console.log(list);
 });
+// firstElementChild
+let firstChild = mainEle.firstElementChild;
+console.log(firstChild);
+firstChild.style.background = "red";
+firstChild.style.fontSize = "40px";
+firstChild.innerHTML = "My Name Syed Nauman Uddin";
+// lasttElementChild
+
+let lastChild = mainEle.lastElementChild;
+console.log(lastChild);
+lastChild.style.background = "blue";
+lastChild.style.fontSize = "20px";
+lastChild.style.borderRadius = "18px";
+// parent element
+let chldBtn = document.querySelector(".buttonChld");
+let btnChild = chldBtn.parentElement;
+console.log(btnChild);
+// Elementclosest
+console.log(chldBtn.closest("#main"));
+console.log(chldBtn.closest("#main").parentElement);
+// nextElementSibling
+console.log(chldBtn.nextElementSibling);
+// previousElementSibling
+console.log(chldBtn.previousElementSibling);
+*/
